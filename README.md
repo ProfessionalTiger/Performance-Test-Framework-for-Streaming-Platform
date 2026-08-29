@@ -1,10 +1,10 @@
-# k6 Performance Test - Myco Smoke Workload
+# k6 Performance Distributed Testing Framework
 
-This repository contains a k6 performance test suite for the Myco streaming platform. The test simulates realistic user behavior patterns across multiple load profiles and user personas.
+This repository contains a k6 performance test suite for the streaming platform. The test simulates realistic user behavior patterns across multiple load profiles and user personas.
 
 ## Overview
 
-The `K6_Performance_Script_main.js` script performs comprehensive performance testing on the Myco streaming application by:
+The `K6_Performance_Script_main.js` script performs comprehensive performance testing on the streaming application by:
 
 - Simulating multiple user personas with different usage patterns
 - Testing critical features: Login, Search, VOD Playback, and Live Stream
