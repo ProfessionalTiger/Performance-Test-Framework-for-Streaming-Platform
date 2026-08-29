@@ -1,10 +1,10 @@
-# k6 Performance Distributed Testing Framework
+# k6 Performance Test - Myco Smoke Workload
 
-This repository contains a k6 performance test suite for the streaming platform. The test simulates realistic user behavior patterns across multiple load profiles and user personas.
+This repository contains a k6 performance test suite for the Myco streaming platform. The test simulates realistic user behavior patterns across multiple load profiles and user personas.
 
 ## Overview
 
-The `K6_Performance_Script_main.js` script performs comprehensive performance testing on the streaming application by:
+The `K6_Performance_Script_main.js` script performs comprehensive performance testing on the Myco streaming application by:
 
 - Simulating multiple user personas with different usage patterns
 - Testing critical features: Login, Search, VOD Playback, and Live Stream
@@ -15,7 +15,7 @@ The `K6_Performance_Script_main.js` script performs comprehensive performance te
 
 ## End-to-End Test Scenario Logic
 
-This automated test simulates how the streaming platform performs under real-world usage. Instead of sending artificial traffic to a single page, it replicates actual human behavior:
+This automated test simulates how the Myco streaming platform performs under real-world usage. Instead of sending artificial traffic to a single page, it replicates actual human behavior:
 
 - **Logging In** - Authenticated user flows with CSRF token handling via NextAuth
 - **Searching** - Users discovering content by querying the search API
@@ -408,7 +408,7 @@ k6 run -e PERSONA=normalVOD K6_Performance_Script_main.js
 
 **Solutions:**
 - Verify credentials are correct and account is active
-- Test URL connectivity: `curl https://abc.io`
+- Test URL connectivity: `curl https://myco.io`
 - Check network conditions and firewall rules
 - Review error logs for detailed response messages
 
@@ -531,4 +531,4 @@ For issues, questions, or contributions:
 
 ## License
 
-Internal Use Only - Performance Testing
+Internal Use Only - Myco Performance Testing
