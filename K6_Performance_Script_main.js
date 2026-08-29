@@ -128,7 +128,7 @@ pyroscope.instrumentHTTP();
 // ============================================================================
 // 2. FEATURE FUNCTIONS
 // ============================================================================
-const BASE_URL = 'https://myco.io';
+const BASE_URL = 'https://abc.io';
 const LOGIN_ACTION_HASH = '25e1b108f109a90f8362f2a9b8b5887da48a1bd3';
 
 function safeJson(res) {
