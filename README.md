@@ -101,7 +101,7 @@ The script will cycle through the CSV data based on Virtual User (VU) IDs. Each 
 
 ### 3. Update Target URL
 
-The test is configured to run against `https://myco.io`. To use a different endpoint, modify the `BASE_URL` constant in the script:
+The test is configured to run against `https://abc.io`. To use a different endpoint, modify the `BASE_URL` constant in the script:
 
 ```javascript
 const BASE_URL = 'https://your-target-url.com';
